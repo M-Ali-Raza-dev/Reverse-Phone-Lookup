@@ -1,0 +1,2 @@
+set BLITZ_API_KEY=blitz_RHRNnXdCVrLAER2kw624xEkh
+node reverse-phone-to-person.js --phone "+1234567890"
